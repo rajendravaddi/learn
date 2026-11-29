@@ -42,12 +42,10 @@ Before learning React or Next.js, understand how the web works.
 
 **TypeScript**
 - Basic types
-- Interfaces
-- Type aliases
-- Generics
-- Enums
-- Utility types
+- Interfaces and Type aliases
 - Type narrowing
+- Generics
+- Utility types
 
 
 ### Phase 2: React
