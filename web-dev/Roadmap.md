@@ -50,17 +50,12 @@ Before learning React or Next.js, understand how the web works.
 
 ### Phase 2: React
 
-Learn React before moving to Next.js.
-
 **React Fundamentals**
 - JSX
 - Components
-- Props
-- State
-- Event handling
-- Conditional rendering
-- Lists and keys
-- Component composition
+- Props and Component composition
+- State, Event handling
+- Conditional rendering, Lists and keys
 
 **React Hooks**
 - useState
