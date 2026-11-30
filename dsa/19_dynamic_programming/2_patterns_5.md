@@ -116,7 +116,7 @@ $$
 Try every possible split point `k`:
 
 $$
-dp[i][j] =\min_{i\leq k<j}(dp[i][k]+dp[k+1][j]+p[i-1]\times p[k]\times p[j])
+dp[i][j] =\min_{i\leq k\lt j}(dp[i][k]+dp[k+1][j]+p[i-1]\times p[k]\times p[j])
 $$
 
 #### Base Case
@@ -311,7 +311,7 @@ The boundaries themselves are not burst in this interval.
 Choose balloon `k` as the last balloon to burst.
 
 $$
-dp[left][right] =\max_{left<k<right}(dp[left][k]+dp[k][right]+a[left]\times a[k]\times a[right])
+dp[left][right] =\max_{left\lt k\lt right}(dp[left][k]+dp[k][right]+a[left]\times a[k]\times a[right])
 $$
 
 #### Base Case
