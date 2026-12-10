@@ -712,3 +712,146 @@
 - Power of two
 - XOR tricks
 - Bit masks
+
+---
+
+# 22. Matrix / 2D Arrays
+
+## Data Structure
+- Matrix representation
+- Row-major and column-major ordering
+- Dense matrix
+- Sparse matrix
+
+## Algorithms
+- Matrix traversal
+- Spiral traversal
+- Diagonal traversal
+- Matrix transposition
+- Matrix rotation
+- Matrix multiplication
+- Search in a sorted matrix
+
+---
+
+# 23. Balanced Binary Search Trees
+
+## Data Structures
+- AVL Tree
+- Red-Black Tree
+
+## Algorithms
+- Left rotation
+- Right rotation
+- Double rotations
+- Search
+- Insertion
+- Deletion
+- Tree rebalancing
+
+---
+
+# 24. Segment Tree
+
+## Data Structure
+- Segment Tree
+- Array-based representation
+- Node-based representation
+
+## Algorithms
+- Tree construction
+- Range sum query
+- Range minimum query
+- Range maximum query
+- Point update
+- Range update
+- Lazy propagation
+
+---
+
+# 25. Fenwick Tree / Binary Indexed Tree
+
+## Data Structure
+- Fenwick Tree
+- Internal representation
+- Least Significant Bit (LSB)
+
+## Algorithms
+- Tree construction
+- Prefix sum query
+- Range sum query
+- Point update
+- Range update
+
+---
+
+# 26. Advanced Sorting and Searching
+
+## Sorting Algorithms
+- Tim Sort
+- Intro Sort
+- Shell Sort
+
+## Searching and Selection Algorithms
+- Jump Search
+- Interpolation Search
+- Exponential Search
+- Quickselect
+- Median of Medians
+
+---
+
+# 27. Advanced Tree Algorithms
+- Lowest Common Ancestor (LCA)
+- Morris Traversal
+- Tree Diameter
+- Tree Serialization and Deserialization
+- Binary Tree Construction from Traversals
+
+---
+
+# 28. Advanced Graph Algorithms – II
+
+## Connectivity Algorithms
+- Strongly Connected Components (SCC)
+- Kosaraju's algorithm
+- Tarjan's SCC algorithm
+- Bridge Finding algorithm
+- Articulation Point algorithm
+
+## Other Graph Algorithms
+- Bipartite Graph Checking
+- Graph Coloring
+- Bidirectional BFS
+- A* Search algorithm
+- Eulerian Path and Circuit
+- Hierholzer's algorithm
+
+---
+
+# 29. Advanced String Algorithms
+- Manacher's algorithm
+- Aho-Corasick algorithm
+- Boyer-Moore String Searching algorithm
+
+---
+
+# 30. Number Theory Algorithms
+- Extended Euclidean algorithm
+- Binary Exponentiation
+- Modular Exponentiation
+- Modular Multiplicative Inverse
+- Prime Factorization
+- Segmented Sieve
+- Smallest Prime Factor (SPF)
+
+---
+
+# 31. Additional Data Structures
+- Monotonic Queue
+- Skip List
+- Bloom Filter
+- B-Tree
+- B+ Tree
+- Interval Tree
+- Binary Trie
