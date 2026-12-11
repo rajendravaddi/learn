@@ -736,22 +736,58 @@
 
 # 23. Balanced Binary Search Trees
 
-## Data Structures
-- AVL Tree
-- Red-Black Tree
-
-## Algorithms
-- Left rotation
-- Right rotation
-- Double rotations
+## AVL Tree
+- Introduction
+- Properties
+- Height and Balance Factor
+- Node Structure and Representation
+- Left Rotation
+- Right Rotation
+- Double Rotations (LR and RL)
 - Search
-- Insertion
-- Deletion
-- Tree rebalancing
+- Insertion and Rebalancing
+- Deletion and Rebalancing
+- Complete Implementation
+- Time and Space Complexity
+- Advantages and Disadvantages
+- Applications
+
+## Red-Black Tree
+- Introduction
+- Properties and Rules
+- Black Height
+- Node Structure and Representation
+- Left Rotation
+- Right Rotation
+- Recoloring
+- Search
+- Insertion and Fix-up
+- Deletion and Fix-up
+- Complete Implementation
+- Time and Space Complexity
+- Advantages and Disadvantages
+- Applications
+- AVL Tree vs Red-Black Tree
 
 ---
 
-# 24. Segment Tree
+# 24. Fenwick Tree / Binary Indexed Tree
+
+## Data Structure
+- Fenwick Tree
+- Internal representation
+- Least Significant Bit (LSB)
+
+## Algorithms
+- Tree construction
+- Prefix sum query
+- Range sum query
+- Point update
+- Range update
+
+---
+
+# 25. Segment Tree
 
 ## Data Structure
 - Segment Tree
@@ -769,28 +805,35 @@
 
 ---
 
-# 25. Fenwick Tree / Binary Indexed Tree
+# 26. Additional Data Structures
 
-## Data Structure
-- Fenwick Tree
-- Internal representation
-- Least Significant Bit (LSB)
-
-## Algorithms
-- Tree construction
-- Prefix sum query
-- Range sum query
-- Point update
-- Range update
+## Data Structures
+- Monotonic Queue
+- Binary Trie
+- Interval Tree
+- B-Tree
+- B+ Tree
+- Skip List
+- Bloom Filter
 
 ---
 
-# 26. Advanced Sorting and Searching
+# 27. Advanced Tree Algorithms
+
+- Binary Tree Construction from Traversals
+- Tree Serialization and Deserialization
+- Tree Diameter
+- Lowest Common Ancestor (LCA)
+- Morris Traversal
+
+---
+
+# 28. Advanced Sorting and Searching
 
 ## Sorting Algorithms
+- Shell Sort
 - Tim Sort
 - Intro Sort
-- Shell Sort
 
 ## Searching and Selection Algorithms
 - Jump Search
@@ -801,16 +844,7 @@
 
 ---
 
-# 27. Advanced Tree Algorithms
-- Lowest Common Ancestor (LCA)
-- Morris Traversal
-- Tree Diameter
-- Tree Serialization and Deserialization
-- Binary Tree Construction from Traversals
-
----
-
-# 28. Advanced Graph Algorithms – II
+# 29. Advanced Graph Algorithms – II
 
 ## Connectivity Algorithms
 - Strongly Connected Components (SCC)
@@ -829,29 +863,20 @@
 
 ---
 
-# 29. Advanced String Algorithms
+# 30. Advanced String Algorithms
+
+- Boyer-Moore String Searching algorithm
 - Manacher's algorithm
 - Aho-Corasick algorithm
-- Boyer-Moore String Searching algorithm
 
 ---
 
-# 30. Number Theory Algorithms
+# 31. Number Theory Algorithms
+
 - Extended Euclidean algorithm
 - Binary Exponentiation
 - Modular Exponentiation
 - Modular Multiplicative Inverse
 - Prime Factorization
-- Segmented Sieve
 - Smallest Prime Factor (SPF)
-
----
-
-# 31. Additional Data Structures
-- Monotonic Queue
-- Skip List
-- Bloom Filter
-- B-Tree
-- B+ Tree
-- Interval Tree
-- Binary Trie
+- Segmented Sieve
